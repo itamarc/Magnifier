@@ -1,0 +1,6 @@
+Initial public release.
+
+- Use camera as a magnifier.
+- Zoom slider for fine control.
+- Flashlight toggle when available.
+- Freeze current image and save to gallery.
